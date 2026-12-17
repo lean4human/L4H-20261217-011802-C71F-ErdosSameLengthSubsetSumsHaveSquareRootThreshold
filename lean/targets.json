@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011802-C71F-ErdosSameLengthSubsetSumsHaveSquareRootThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "55c30d78189609e1b6bbfd738856e6eac26358c1622df155e45165ddf59f3864",
+      "source": {
+        "revision": "6f9bd400a5b912b69942f67dd10d33f2fdfb21c6",
+        "path": "README.md",
+        "sha256": "48f0794aa3f15f187759575f78a1e8445c02d566df2139687774cf9fc4e6b05c",
+        "authors": [
+          "Salvatore Mercuri"
+        ],
+        "locator": "Formal Conjectures, first public revision of Erdős Problem 789, question at line 74 and precise proposition at line 77.",
+        "prior_credit": "Paul Erdős formulated the original subset-selection problem. E. G. Straus proved the square-root upper bound. Conjectures.io certified Elias’s refutation, which proves that the threshold divided by the square root tends to zero."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $h(n)$ be the largest integer $m$ such that every $n$-element set $A\\subseteq\\mathbb Z$ contains a subset $B$ with $|B|\\ge m$ and the following property. For any two nonempty subsets $S,T\\subseteq B$,\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in T}x \\quad\\Longrightarrow\\quad |S|=|T|.\n$$\n\nDoes $h(n)=\\Theta(\\sqrt n)$ as $n\\to\\infty$?",
+          "title": "Square-root order for subsets whose equal sums have equal length",
+          "value": "The formal statement pins down the two-sided square-root estimate for arbitrary integer sets and gives a precise target for checking the known refutation."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $h(n)$ 为满足下述条件的最大整数 $m$。任意含 $n$ 个元素的整数集合 $A\\subseteq\\mathbb Z$ 都有一个子集 $B$，使得 $|B|\\ge m$，且任意两个非空子集 $S,T\\subseteq B$ 都满足\n$$\n\\sum_{x\\in S}x=\\sum_{x\\in T}x \\quad\\Longrightarrow\\quad |S|=|T|.\n$$\n\n当 $n\\to\\infty$ 时，是否有 $h(n)=\\Theta(\\sqrt n)$？",
+          "title": "等和必有相同项数的整数子集保证规模是否为平方根阶",
+          "value": "固定适用于任意整数集合的双边平方根阶命题，便于对照已有否证核查它的确切范围。"
+        }
+      }
+    }
+  }
 }
